@@ -253,6 +253,10 @@ npx vercel --prod dist
 4. Push to branch: `git push origin feature/amazing-feature`
 5. Open Pull Request
 
+### Maths quiz resources
+
+The two Odia numeral questions in the maths quiz are adapted from [Odia Place-Value Pairs by ModuMath](https://huggingface.co/datasets/lmo0317/odia-place-value-pairs) (CC BY 4.0). Teachers can download all 48 practice prompts with answer keys there. The in-game questions include a Hindi translation and run offline.
+
 ### Areas for Contribution
 - Cultural content and Odia heritage facts
 - Hindi/Odia translation improvements
