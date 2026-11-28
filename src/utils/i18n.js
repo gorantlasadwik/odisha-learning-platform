@@ -319,6 +319,10 @@ const resources = {
       "answer_math_14": "4",
       "question_math_15": "Solve: 3x + 5 = 20, find x",
       "answer_math_15": "5",
+      "question_math_16": "୧,୦୧,୦୦୧ □ ୧୦୧୦୦୧. Fill the box with <, = or >.",
+      "answer_math_16": "=",
+      "question_math_17": "What is the distance between ୯୯୯୯୯ and ୧,୦୦,୦୦୦? Subtract the smaller number from the larger.",
+      "answer_math_17": "1",
 
       // Additional General Knowledge Questions (3-15)
       "question_gk_3": "What is the capital of Australia?",
@@ -639,6 +643,10 @@ const resources = {
       "answer_math_14": "4",
       "question_math_15": "हल करें: 3x + 5 = 20, x का मान ज्ञात करें",
       "answer_math_15": "5",
+      "question_math_16": "୧,୦୧,୦୦୧ □ ୧୦୧୦୦୧। खाली जगह में <, = या > भरें।",
+      "answer_math_16": "=",
+      "question_math_17": "୯୯୯୯୯ और ୧,୦୦,୦୦୦ का अंतर कितना है? बड़ी संख्या में से छोटी संख्या घटाएँ।",
+      "answer_math_17": "1",
 
       // Additional General Knowledge Questions (3-15) - Hindi
       "question_gk_3": "ऑस्ट्रेलिया की राजधानी क्या है?",
@@ -991,6 +999,10 @@ const resources = {
       "answer_math_14": "4",
       "question_math_15": "ସମାଧାନ କରନ୍ତୁ: 3x + 5 = 20, x ର ମୂଲ୍ୟ ଜ୍ଞାତ କରନ୍ତୁ",
       "answer_math_15": "5",
+      "question_math_16": "୧,୦୧,୦୦୧ □ ୧୦୧୦୦୧ । ଖାଲି ଘରେ <, = କିମ୍ବା > ଲେଖ।",
+      "answer_math_16": "=",
+      "question_math_17": "୯୯୯୯୯ ଓ ୧,୦୦,୦୦୦ ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ କେତେ? ବଡ଼ ସଂଖ୍ୟାରୁ ସାନ ସଂଖ୍ୟାକୁ ବିୟୋଗ କର।",
+      "answer_math_17": "1",
 
       // Additional General Knowledge Questions (3-15) - Odia
       "question_gk_3": "ଅସ୍ଟ୍ରେଲିଆର ରାଜଧାନୀ କ'ଣ?",

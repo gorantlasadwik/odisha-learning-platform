@@ -222,6 +222,20 @@ export const QUESTION_BANK = {
       answerKey: 'answer_math_15',
       difficulty: 'hard',
       points: 20
+    },
+    {
+      id: 'math_16',
+      questionKey: 'question_math_16',
+      answerKey: 'answer_math_16',
+      difficulty: 'medium',
+      points: 15
+    },
+    {
+      id: 'math_17',
+      questionKey: 'question_math_17',
+      answerKey: 'answer_math_17',
+      difficulty: 'medium',
+      points: 15
     }
   ],
 
